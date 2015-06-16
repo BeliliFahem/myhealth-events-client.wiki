@@ -24,7 +24,9 @@ This aplication use "material-design" for GUI.
 
 [SCREENSHOT-3.2-Response to event](https://drive.google.com/file/d/0B_WN31VUyx3odGpiSUFPYXdmQWM/view?usp=sharing)
 
-[SCREENSHOT-4-Alert hyperglicemia](https://drive.google.com/file/d/0B_WN31VUyx3oaWtzeU1uTXpka2c/view?usp=sharing)
+[SCREENSHOT-3.2-Alert hyperglicemia](https://drive.google.com/file/d/0B_WN31VUyx3odGpiSUFPYXdmQWM/view?usp=sharing)
+
+[SCREENSHOT-4-](https://drive.google.com/file/d/0B_WN31VUyx3oaWtzeU1uTXpka2c/view?usp=sharing)
 
 [SCREENSHOT-5-Response to alert](https://drive.google.com/file/d/0B_WN31VUyx3oOGszQXZJRWpzNGM/view?usp=sharing)
 
