@@ -14,10 +14,18 @@ This aplication use "material-design" for GUI.
 
 
 [SCREENSHOT-1-Login](https://drive.google.com/file/d/0B_WN31VUyx3oRUtSTDh1bjFKYXc/view?usp=sharing)
+
+
 [SCREENSHOT-2-Events list](https://drive.google.com/file/d/0B_WN31VUyx3obzJzOGZFcWpHOTQ/view?usp=sharing)
+
+
 [SCREENSHOT-3.1-Response to event](https://drive.google.com/file/d/0B_WN31VUyx3oZ0RJWU9mZFMzZzg/view?usp=sharing)
+
+
 [SCREENSHOT-3.2-Response to event](https://drive.google.com/file/d/0B_WN31VUyx3odGpiSUFPYXdmQWM/view?usp=sharing)
+
 [SCREENSHOT-4-Alert hyperglicemia](https://drive.google.com/file/d/0B_WN31VUyx3oaWtzeU1uTXpka2c/view?usp=sharing)
+
 [SCREENSHOT-5-Response to alert](https://drive.google.com/file/d/0B_WN31VUyx3oOGszQXZJRWpzNGM/view?usp=sharing)
 [SCREENSHOT-6-Alert insulin](https://drive.google.com/file/d/0B_WN31VUyx3oXzg1TWphSEVZLW8/view?usp=sharing)
 [SCREENSHOT-7](https://drive.google.com/file/d/0B_WN31VUyx3oUkZFcUJZd010Ulk/view?usp=sharing)
