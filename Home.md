@@ -25,15 +25,11 @@ This aplication use "material-design" for GUI.
 
 [SCREENSHOT-5-Alert hyperglicemia](https://drive.google.com/file/d/0B_WN31VUyx3odGpiSUFPYXdmQWM/view?usp=sharing)
 
-[SCREENSHOT-6-](https://drive.google.com/file/d/0B_WN31VUyx3oaWtzeU1uTXpka2c/view?usp=sharing)
+[SCREENSHOT-6-Response to alert](https://drive.google.com/file/d/0B_WN31VUyx3oQ2t4VjY3bmFLdTQ/view?usp=sharing)
 
-[SCREENSHOT-7-Response to alert](https://drive.google.com/file/d/0B_WN31VUyx3oOGszQXZJRWpzNGM/view?usp=sharing)
+[SCREENSHOT-7-Alert insulin](https://drive.google.com/file/d/0B_WN31VUyx3oXzg1TWphSEVZLW8/view?usp=sharing)
 
-[SCREENSHOT-8-Alert insulin](https://drive.google.com/file/d/0B_WN31VUyx3oXzg1TWphSEVZLW8/view?usp=sharing)
+[SCREENSHOT-8-Response to alert](https://drive.google.com/file/d/0B_WN31VUyx3oUkZFcUJZd010Ulk/view?usp=sharing)
 
-[SCREENSHOT-9](https://drive.google.com/file/d/0B_WN31VUyx3oUkZFcUJZd010Ulk/view?usp=sharing)
-
-[SCREENSHOT-10](https://drive.google.com/file/d/0B_WN31VUyx3obkxJQnZ2N0VwZ3M/view?usp=sharing)
-
-[SCREENSHOT-11](https://drive.google.com/file/d/0B_WN31VUyx3oQ2t4VjY3bmFLdTQ/view?usp=sharing)
+[SCREENSHOT-9-Alert call Dr.](https://drive.google.com/file/d/0B_WN31VUyx3oOGszQXZJRWpzNGM/view?usp=sharing)
 
