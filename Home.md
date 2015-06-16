@@ -13,5 +13,5 @@ This app is based on WebSocket with the API http://wamp.ws/. So, a bidirectional
 This aplication use "material-design" for GUI.
 
 
-![Screenshot-1](https://drive.google.com/file/d/0B_WN31VUyx3oRUtSTDh1bjFKYXc/view?usp=sharing)
+[SCREENSHOT-1](https://drive.google.com/file/d/0B_WN31VUyx3oRUtSTDh1bjFKYXc/view?usp=sharing)
 
