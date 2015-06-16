@@ -1,7 +1,7 @@
-Welcome to the myhealth-events-client wiki!
+Welcome to the myhealth-events Android  client wiki!
 
 
-This application is developped for the ITEA3-Empathic europen project.
+This Android application is developped for the ITEA3-Empathic europen project.
 
 
 The aim of the application is to recieve, in real-time, health events (reminder, advice, alert) and interact with the patient to collect more information.
